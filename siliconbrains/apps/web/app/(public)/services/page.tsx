@@ -9,8 +9,8 @@ import type { Service } from "@/lib/types";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata(
-  "Web, Android & Custom Software Services",
-  "SiliconBrains builds full-stack web applications, Android apps, backend systems, cloud infrastructure, and AI solutions tailored to your organization.",
+  "Web, Android & Software Services in Nagpur",
+  "Discover web and Android app development, custom software, backend API, database, and deployment services from SiliconBrains in Nagpur, India.",
   "/services",
 );
 
@@ -30,8 +30,8 @@ export default async function ServicesPage() {
     <div className="flex flex-col">
       <PageHero
         label="Our Services"
-        title={<>Digital Products,<br />Built Around Your Goals.</>}
-        subtitle="From frontend experiences to backend systems and Android applications, we handle the complete development journey."
+        title={<>Custom Software,<br />Built Around Your Goals.</>}
+        subtitle="Web application, Android app, and backend development for startups and businesses in Nagpur, across India, and worldwide."
       />
 
       {/* ------------------------------------------------- What We Do -------- */}

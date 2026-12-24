@@ -7,8 +7,8 @@ import teamPhoto from "@/components/public/images/teamTwo.png";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata(
-  "About SiliconBrains",
-  "Meet SiliconBrains, a software engineering studio building dependable digital products for startups, businesses, and institutions.",
+  "About Our Nagpur Software Development Studio",
+  "Meet SiliconBrains, a Nagpur software studio building dependable web applications, Android apps, and custom digital products for startups and businesses.",
   "/about",
 );
 
@@ -48,7 +48,7 @@ export default function AboutPage() {
       <PageHero
         label="About Us"
         title="Building Modern Digital Products for Ambitious Ideas."
-        subtitle="SiliconBrains is a software development company focused on creating modern web applications and Android solutions for businesses, startups, institutions and individuals."
+        subtitle="Based in Nagpur, Maharashtra, SiliconBrains is a software development company creating modern web applications and Android solutions for businesses, startups, institutions, and teams worldwide."
         actions={
           <Button href="/contact" variant="primary" size="lg">
             Start a Project <Icon name="arrow" size={14} />

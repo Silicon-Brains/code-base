@@ -8,8 +8,8 @@ import type { Faq } from "@/lib/types";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata(
-  "Contact SiliconBrains",
-  "Discuss your web application, Android app, or software engineering project with SiliconBrains. Tell us what you are building and get a clear next step.",
+  "Start a Custom Software Project",
+  "Contact SiliconBrains in Nagpur, India about your custom website, web app, Android app, or backend project. Share your goals and plan the next step.",
   "/contact",
 );
 

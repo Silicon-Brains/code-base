@@ -12,7 +12,7 @@ const plusJakarta = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "SiliconBrains | Custom Software Development Studio",
+    default: "Custom Software Development Company in Nagpur, India",
     template: `%s | ${SITE_NAME}`,
   },
   description: SITE_DESCRIPTION,
@@ -20,18 +20,13 @@ export const metadata: Metadata = {
   category: "technology",
   keywords: [
     "SiliconBrains",
-    "siliconbrains nagpur",
-    "siliconbrains india",
-    "mohit shivankar",
-    "mr.slicon",
-    "Siliconbrains Softwares",
-    "custom software development",
+    "custom software development Nagpur",
+    "software development company India",
     "web application development",
     "Android app development",
-    "full-stack development",
-    "software engineering studio",
-    "software development company India",
-    "custom software development India",
+    "backend development",
+    "startup MVP development",
+    "full-stack software development",
   ],
   alternates: { canonical: "/" },
   authors: [{ name: SITE_NAME, url: SITE_URL }],
@@ -72,7 +67,25 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         name: "SiliconBrains",
         url: SITE_URL,
         description: SITE_DESCRIPTION,
-        email: "contact@siliconbrains.in",
+        address: {
+          "@type": "PostalAddress",
+          addressLocality: "Nagpur",
+          addressRegion: "Maharashtra",
+          postalCode: "440034",
+          addressCountry: "IN",
+        },
+        contactPoint: {
+          "@type": "ContactPoint",
+          contactType: "business inquiries",
+          email: "contact@siliconbrains.in",
+        },
+        areaServed: ["India", "Worldwide"],
+        knowsAbout: [
+          "Custom software development",
+          "Web application development",
+          "Android application development",
+          "Backend systems and API development",
+        ],
       },
       {
         "@type": "WebSite",
@@ -85,7 +98,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     ],
   };
   return (
-    <html lang="en" className={plusJakarta.variable}>
+    <html lang="en-IN" className={plusJakarta.variable}>
       <body className="font-display">
         <script
           type="application/ld+json"

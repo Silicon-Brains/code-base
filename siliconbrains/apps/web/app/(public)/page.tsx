@@ -4,31 +4,13 @@ import Button from "@/components/Button";
 import Card from "@/components/Card";
 import TechChips from "@/components/TechChips";
 import { LaptopFrame, PhoneFrame } from "@/components/DeviceFrame";
-import type { Metadata } from "next";
-import { DEFAULT_OG_IMAGE } from "@/lib/seo";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Custom Web & Android App Development",
-  description:
-    "SiliconBrains designs and builds custom web applications, backend platforms, and Android apps for startups and businesses. From product strategy to launch, build with an experienced engineering team.",
-  alternates: { canonical: "/" },
-  openGraph: {
-    title: "Custom Web & Android App Development | SiliconBrains",
-    description:
-      "Build reliable digital products with SiliconBrains. Custom web platforms, backend systems, and Android applications designed around your goals.",
-    url: "/",
-    type: "website",
-    siteName: "SiliconBrains",
-    images: [{ url: DEFAULT_OG_IMAGE, width: 1200, height: 630, alt: "SiliconBrains custom software development studio" }],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Custom Web & Android App Development | SiliconBrains",
-    description:
-      "Custom web platforms, backend systems, and Android applications designed around your goals.",
-    images: [DEFAULT_OG_IMAGE],
-  },
-};
+export const metadata = pageMetadata(
+  "Custom Software Development in Nagpur",
+  "SiliconBrains is a Nagpur software studio building custom websites, web apps, Android applications, and backend systems for businesses in India and worldwide.",
+  "/",
+);
 
 // ---------------------------------------------------------------------------
 // Local content — every block below is *intentionally* hardcoded JSX for the
@@ -219,12 +201,12 @@ export default function LandingPage() {
           <div className="hero-copy-enter">
             <SectionLabel>Software Engineering Studio</SectionLabel>
             <h1 className="max-w-2xl text-4xl font-bold leading-[1.02] tracking-[-0.045em] text-on-surface md:text-5xl lg:text-[4.25rem]">
-              Software that moves
+              Custom software
               <br />
-              your business <span className="text-primary">forward.</span>
+              that moves your business <span className="text-primary">forward.</span>
             </h1>
             <p className="mt-6 max-w-xl text-base leading-7 text-on-surface-variant md:text-lg md:leading-8">
-              We partner with ambitious teams to design and build dependable web platforms, mobile apps, and software systems—from the first technical decision to launch.
+              SiliconBrains is a Nagpur, India software development studio. We build custom web applications, Android apps, and backend systems for ambitious teams—from the first technical decision to launch.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Button href="/contact" variant="primary" size="lg" className="!bg-white !text-[#123c2e] hover:!bg-[#e8f0e5]">
@@ -275,6 +257,20 @@ export default function LandingPage() {
             </div>
           ))}
         </div>
+      </Section>
+
+      {/* ================= SOFTWARE DEVELOPMENT PARTNER ================= */}
+      <Section className="pt-20">
+        <SectionLabel>Software Development in Nagpur, India</SectionLabel>
+        <h2 className="text-3xl font-bold tracking-tight text-on-surface md:text-4xl">
+          A Software Partner for Your Next Stage of Growth.
+        </h2>
+        <p className="mt-4 max-w-3xl text-base leading-7 text-on-surface-variant">
+          Based in Nagpur, Maharashtra, SiliconBrains works with startups, growing businesses, and organizations across India and worldwide. Our team plans, designs, and develops custom websites, web applications, Android apps, and the backend systems that connect them. From an early product idea to modernizing an existing platform, we focus on clear communication, practical engineering, and software built around your users and goals.
+        </p>
+        <p className="mt-4 max-w-3xl text-base leading-7 text-on-surface-variant">
+          Whether you need a business website, a startup MVP, an internal management system, or a mobile app integrated with your existing services, we can help define the scope and guide development through launch and ongoing improvements.
+        </p>
       </Section>
 
       {/* ================= WHAT WE DO ================= */}

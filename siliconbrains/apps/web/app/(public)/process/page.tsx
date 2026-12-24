@@ -7,8 +7,8 @@ import type { ProcessStep } from "@/lib/types";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata(
-  "Our Software Development Process",
-  "See how SiliconBrains takes software projects from discovery and architecture through development, launch, and ongoing improvement.",
+  "Our Custom Software Development Process",
+  "Explore how SiliconBrains takes custom software from discovery and technical planning through development, launch, and ongoing improvement.",
   "/process",
 );
 

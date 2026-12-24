@@ -10,8 +10,8 @@ import type { Project } from "@/lib/types";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata(
-  "Software Development Projects",
-  "Explore web platforms, mobile apps, and custom software projects built by SiliconBrains for real business needs.",
+  "Custom Software & App Development Portfolio",
+  "Explore SiliconBrains project case studies featuring custom web applications, Android apps, and software platforms built to solve real business needs.",
   "/projects",
 );
 
